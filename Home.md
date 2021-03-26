@@ -2,7 +2,7 @@ Welcome to the compiler wiki!
 
 # Compiler
 
-This is a part of Java OS project. You can download [here](http://s55969da3.adsl.online.nl/files/compiler.zip).
+This is a part of Java OS project. You can download [here](http://s55969da3.adsl.online.nl/files/compiler.zip). It compiles Java bytecode to native machine code.
 
 ## Build
 
