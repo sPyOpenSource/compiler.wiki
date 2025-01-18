@@ -2,7 +2,7 @@ Welcome to the compiler wiki!
 
 # Compiler
 
-This is a part of Java OS project. You can download [here](https://github.com/sPyOpenSource/compiler/raw/j2ll/dist/Compiler.jar). It compiles Java bytecode to native machine code.
+This is a part of Java OS project. You can download jar file [here](https://github.com/sPyOpenSource/compiler/raw/j2ll/dist/Compiler.jar). It compiles Java bytecode to native machine code.
 
 ## Build
 
