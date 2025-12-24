@@ -10,4 +10,4 @@ Run following command to get the source code:
 
     git clone git://s55969da3.adsl.online.nl/jx/compiler.git
 
-This is a [NetBeans](https://netbeans.org/) project.
+You can use [NetBeans](https://netbeans.org/) to edit this project.
