@@ -1,0 +1,1 @@
+It translate bytecode to IR.
