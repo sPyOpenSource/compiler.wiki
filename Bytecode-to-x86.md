@@ -1,1 +1,1 @@
-It translate bytecode to [x84](https://en.wikipedia.org/wiki/X86).
+It can translate bytecode to [x84](https://en.wikipedia.org/wiki/X86) native code.
