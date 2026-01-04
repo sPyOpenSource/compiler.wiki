@@ -1,1 +1,1 @@
-It translate bytecode to [IR](https://en.wikipedia.org/wiki/Intermediate_representation).
+It can translate bytecode to [IR](https://en.wikipedia.org/wiki/Intermediate_representation).
