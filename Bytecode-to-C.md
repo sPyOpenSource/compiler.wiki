@@ -1,1 +1,1 @@
-It translate bytecode to [C](https://en.wikipedia.org/wiki/C_(programming_language)).
+It can translate bytecode to [C](https://en.wikipedia.org/wiki/C_(programming_language)).
