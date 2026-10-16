@@ -1,1 +1,1 @@
-It can translate bytecode to [x84](https://en.wikipedia.org/wiki/X86) native code.
+Then it translates IR to [x84](https://en.wikipedia.org/wiki/X86) native code.
