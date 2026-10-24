@@ -1,1 +1,1 @@
-It translates first bytecode to an [IR](https://en.wikipedia.org/wiki/Intermediate_representation).
+This program translates first the bytecode to an [IR](https://en.wikipedia.org/wiki/Intermediate_representation).
