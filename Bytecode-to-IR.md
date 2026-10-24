@@ -1,1 +1,1 @@
-This program translates first the bytecode to an [IR](https://en.wikipedia.org/wiki/Intermediate_representation).
+This program translates first the bytecode to an [IR](https://en.wikipedia.org/wiki/Intermediate_representation). It uses the IR to optimize the code.
