@@ -1,1 +1,1 @@
-Finally it translates IR to [x84](https://en.wikipedia.org/wiki/X86) native code. Then it run on the CPU of your computer.
+Finally it translates IR to [x86](https://en.wikipedia.org/wiki/X86) native code. Then it run on the CPU of your computer.
