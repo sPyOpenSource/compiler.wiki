@@ -8,6 +8,6 @@ This is a part of Java OS project. You can download jar file [here](https://gith
 
 Run following command to get the source code:
 
-    git clone git://s55969da3.adsl.online.nl/jx/compiler.git
+    git clone https://github.com/sPyOpenSource/compiler.git
 
 You can use [NetBeans](https://netbeans.org/) to edit this project.
